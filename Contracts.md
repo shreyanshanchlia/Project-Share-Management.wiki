@@ -3,7 +3,7 @@
    - Stores project information
       * Project Name
       * Project ID
-      * Founder[]
+      * Founders [ ]
 1. **Contributor**
    - Stores Contributor Details
       * Contributor ID
